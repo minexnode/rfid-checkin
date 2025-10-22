@@ -9,13 +9,19 @@
  * @version 3.0 - Complete Database Restructure
  */
 
-// Database configuration
+// Load the main bootstrap file to access the application services
+require_once __DIR__ . '/../bootstrap.php';
+
+use RfidCheckin\Services\ConfigurationService;
+
+// Get the configuration from the service
+$configService = ConfigurationService::getInstance();
 $config = [
-    'host' => 'localhost',
-    'username' => 'root',
-    'password' => '',
-    'database' => 'rfid_checkin_system',
-    'charset' => 'utf8mb4'
+    'host' => $configService->get('database.host'),
+    'username' => $configService->get('database.username'),
+    'password' => $configService->get('database.password'),
+    'database' => $configService->get('database.name'),
+    'charset' => $configService->get('database.charset')
 ];
 
 /**

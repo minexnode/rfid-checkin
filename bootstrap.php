@@ -41,6 +41,9 @@ spl_autoload_register(function ($className) {
 // Import the main application class
 use RfidCheckin\Application;
 
+// Force a new instance of the ConfigurationService to be created
+\RfidCheckin\Services\ConfigurationService::resetInstance();
+
 try {
     // Create and run the application
     $app = new Application();

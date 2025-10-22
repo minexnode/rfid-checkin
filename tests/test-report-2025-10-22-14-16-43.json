@@ -1,0 +1,75 @@
+{
+    "summary": {
+        "total_tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "success_rate": 100,
+        "execution_time": 0.011,
+        "memory_used": 0.21
+    },
+    "results": [
+        {
+            "suite": "Service Tests",
+            "name": "ConfigurationService loads DB_HOST",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.106695
+        },
+        {
+            "suite": "Service Tests",
+            "name": "ConfigurationService loads DB_USER",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.106701
+        },
+        {
+            "suite": "Service Tests",
+            "name": "ConfigurationService loads DB_PASS",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.106703
+        },
+        {
+            "suite": "Service Tests",
+            "name": "ConfigurationService loads DB_NAME",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.106705
+        },
+        {
+            "suite": "Service Tests",
+            "name": "DatabaseService returns a PDO connection",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.116092
+        },
+        {
+            "suite": "Service Tests",
+            "name": "Simple query executes under 100ms",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.116899
+        },
+        {
+            "suite": "Service Tests",
+            "name": "Query returns expected result",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.116906
+        },
+        {
+            "suite": "Integration Tests",
+            "name": "Database transaction started",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.11738
+        },
+        {
+            "suite": "Integration Tests",
+            "name": "Database transaction rolled back",
+            "passed": true,
+            "error": null,
+            "timestamp": 1761142603.117476
+        }
+    ]
+}

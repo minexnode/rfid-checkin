@@ -10,6 +10,9 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
+// Include the test bootstrap file
+require_once __DIR__ . '/test-bootstrap.php';
+
 // Include the test framework
 require_once __DIR__ . '/TestFramework.php';
 

@@ -59,7 +59,7 @@ class ConfigurationService
             ],
             'database' => [
                 'host' => $_ENV['DB_HOST'] ?? 'localhost',
-                'name' => $_ENV['DB_NAME'] ?? 'rfid_checking',
+                'name' => $_ENV['DB_NAME'] ?? 'rfid_checkin_system',
                 'username' => $_ENV['DB_USER'] ?? 'root',
                 'password' => $_ENV['DB_PASS'] ?? '',
                 'charset' => $_ENV['DB_CHARSET'] ?? 'utf8mb4',
@@ -159,4 +159,12 @@ class ConfigurationService
      * Prevent unserialization
      */
     public function __wakeup() {}
+
+    /**
+     * Reset the singleton instance for testing
+     */
+    public static function resetInstance(): void
+    {
+        self::$instance = null;
+    }
 }

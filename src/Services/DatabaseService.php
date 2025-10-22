@@ -100,6 +100,11 @@ class DatabaseService
                 PDO::ATTR_TIMEOUT => 10,
             ]
         ];
+
+        echo "DB_HOST: {$this->connectionConfig['host']}\n";
+        echo "DB_NAME: {$this->connectionConfig['dbname']}\n";
+        echo "DB_USER: {$this->connectionConfig['username']}\n";
+        echo "DB_PASS: {$this->connectionConfig['password']}\n";
     }
 
     /**
@@ -522,6 +527,14 @@ class DatabaseService
     public function getQueryCount(): int
     {
         return count($this->queryStats);
+    }
+
+    /**
+     * Get connection configuration for debugging
+     */
+    public function getConnectionConfig(): array
+    {
+        return $this->connectionConfig;
     }
 
     /**
